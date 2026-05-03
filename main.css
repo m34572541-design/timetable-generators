@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Advanced Timetable Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>📅 Advanced Timetable Generator</h1>
+
+<div class="container">
+  <input type="text" id="subjects" placeholder="Enter subjects (comma separated)">
+  <button onclick="generateTimetable()">Generate</button>
+  <button onclick="saveTimetable()">Save</button>
+  <button onclick="loadTimetable()">Load</button>
+</div>
+
+<table id="timetable">
+  <thead>
+    <tr>
+      <th>Day</th>
+      <th>P1</th>
+      <th>P2</th>
+      <th>P3</th>
+      <th>P4</th>
+      <th>P5</th>
+    </tr>
+  </thead>
+  <tbody></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
